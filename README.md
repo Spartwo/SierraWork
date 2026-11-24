@@ -1,3 +1,25 @@
+# Sierra Commission 5 Tracker
+✅ Complete | 🟧 Mask in Progress | 🟦 Configuration In Progress | ⬛ Identified | 🟥 Untouched
+
+### Droid Corp Munitions
+##### Guns
+* ✅ ADEN Mk4 30mm Cannon
+* ✅ BK-27 Mauser 27mm Cannon
+* ✅ GAU-8/A Avenger 30mm Cannon
+* ✅ GPU-5/A 30mm Gunpod
+* ✅ GSh-23L 23mm Cannon
+* ✅ GSh-30-1 30mm Cannon
+* ✅ M39A3 20mm Cannon
+* ✅ M61A2 Vulcan 20mm Cannon
+* ✅ MK4 Mod 0 20mm Gunpod
+* ✅ NEXTER 30M791 30mm Cannon
+* ✅ SUU-23/A 20mm Gunpod
+* ✅ UPK-23 23mm Gunpod
+* ✅ 9-A-086 NR-30mm Cannon
+###### Sensors
+* 🟥 AN/ALQ-99 ECM Pod
+* ✅ TP-23M IRST
+
 # Sierra Commission 4 Tracker
 ✅ Complete | 🟧 Mask in Progress | 🟦 Configuration In Progress | ⬛ Identified | 🟥 Untouched
 
@@ -36,7 +58,6 @@
 ##### MISC
 * ✅ Helix Power Supply
 * ✅ Blackhawk Power Supply
-
 ### NMB
 ##### COCKPITS
 * ✅ C919 Cockpit
